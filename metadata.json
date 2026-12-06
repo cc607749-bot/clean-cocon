@@ -1,0 +1,6 @@
+{
+  "name": "Clean Cocoon",
+  "description": "Deep cleaning and heavy item shifting for unfurnished apartments by Chetan Consultant. Balcony, fan, kitchen, and bathroom housekeeping services. Contact: 9318464085.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
